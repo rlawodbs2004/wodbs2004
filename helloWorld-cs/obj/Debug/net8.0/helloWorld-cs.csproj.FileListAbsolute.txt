@@ -1,0 +1,14 @@
+C:\KJY\PL\Code-Practice\helloWorld-cs\bin\Debug\net8.0\helloWorld-cs.exe
+C:\KJY\PL\Code-Practice\helloWorld-cs\bin\Debug\net8.0\helloWorld-cs.deps.json
+C:\KJY\PL\Code-Practice\helloWorld-cs\bin\Debug\net8.0\helloWorld-cs.runtimeconfig.json
+C:\KJY\PL\Code-Practice\helloWorld-cs\bin\Debug\net8.0\helloWorld-cs.dll
+C:\KJY\PL\Code-Practice\helloWorld-cs\bin\Debug\net8.0\helloWorld-cs.pdb
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\helloWorld-cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\helloWorld-cs.AssemblyInfoInputs.cache
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\helloWorld-cs.AssemblyInfo.cs
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\helloWorld-cs.csproj.CoreCompileInputs.cache
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\helloWorld-cs.dll
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\refint\helloWorld-cs.dll
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\helloWorld-cs.pdb
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\helloWorld-cs.genruntimeconfig.cache
+C:\KJY\PL\Code-Practice\helloWorld-cs\obj\Debug\net8.0\ref\helloWorld-cs.dll
